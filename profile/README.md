@@ -8,6 +8,11 @@ The plugins help visitors find more of your content: related posts, popular post
 
 For the full list, including utility plugins, developer libraries and retired projects, see [webberzone.github.io](https://webberzone.github.io).
 
+## Coming soon
+
+- **[ISentThis](https://isentthis.com/):** Send it now, read it later. Keep clean copies of saved links to search, highlight and read offline.
+- **[Knowledge Base Cloud](https://webberzone.net/):** Hosted knowledge bases with every Knowledge Base Pro feature, across multiple sites.
+
 ## Plugins
 
 | Plugin | What it does |
